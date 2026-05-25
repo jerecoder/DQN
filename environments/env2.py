@@ -6,7 +6,7 @@ import numpy as np
 class RandomObsBinaryRewardEnv(gym.Env):
     def __init__(self):
         self.states = [-1, 1]
-        self.actions = [-1, 1]
+        self.actions = [0]
         self.observation_space = gym.spaces.Box(
             low=-1,
             high=1,

@@ -4,7 +4,7 @@ from typing import Optional
 
 class ConstantRewardEnv(gym.Env):
     def __init__(self):
-        self.actions = [-1, 1]
+        self.actions = [0]
         self.observation_space = gym.spaces.Discrete(1)
         self.action_space = gym.spaces.Discrete(len(self.actions))
         self.name = "ConstantRewardEnv"
